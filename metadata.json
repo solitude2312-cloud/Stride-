@@ -1,0 +1,6 @@
+{
+  "name": "Stride",
+  "description": "Offline-first daily activity and habit command center with proof-verified logging, RPG progression, and an AI-generated character narrator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
